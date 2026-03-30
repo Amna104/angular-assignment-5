@@ -1,0 +1,12 @@
+<div class="seat-grid">
+  @for (seat of seats; track seat) {
+    <button
+      class="seat-btn"
+      (click)="toggleSeat(seat)"
+      [class.reserved]="event?.reservedSeats?.includes(seat)"
+      appHoverEffect
+    >
+      Seat {{ seat }}
+    </button>
+  }
+</div>

@@ -1,0 +1,17 @@
+.reserved {
+  background: #ef4444;
+  color: white;
+}
+
+.seat-btn {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 10px;
+}
